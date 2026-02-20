@@ -2,6 +2,15 @@
   "title": "REAL-Video-Enhancer",
   "description": "",
   "icon": "icon.png",
-  "links": [],
+  "links": [
+    {
+      "title": "github",
+      "value": "https://github.com/TNTwise"
+    },
+    {
+      "title": "website",
+      "value": "https://github.com/TNTwise/REAL-Video-Enhancer.git"
+    }
+  ],
   "posts": []
 }
