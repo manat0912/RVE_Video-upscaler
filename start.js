@@ -8,7 +8,7 @@ module.exports = {
         venv: "env",
         path: "app",
         message: [
-          "python app.py",
+          "python REAL-Video-Enhancer.py",
         ],
         on: [{
           "event": "/(http:\\/\\/[0-9.:]+)/",
