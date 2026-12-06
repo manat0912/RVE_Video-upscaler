@@ -12,8 +12,10 @@ module.exports = {
       method: "shell.run",
       params: {
         venv: "env",
+        venv_python: "3.11",
         path: "app",
         message: [
+          "python -c \"import sys; assert sys.version_info >= (3, 11), 'RVE requires Python 3.11 or newer; reset and reinstall the environment'\"",
           "uv pip install -r requirements.txt",
           "uv pip install -r backend/requirements.txt",
           "pyside6-uic -g python testRVEInterface.ui > mainwindow.py",
